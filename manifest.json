@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "JSON & CSV Lens",
+  "short_name": "Lens",
+  "version": "1.0.0",
+  "description": "Turns raw JSON, JSON Lines and CSV into a searchable tree, sortable table and column stats. JSONPath, exact big numbers.",
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "action": { "default_title": "Open JSON & CSV Lens (paste or drop a file)", "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png" } },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["storage"],
+  "content_scripts": [
+    { "matches": ["<all_urls>"], "js": ["lib/lens-core.js", "lib/lens-ui.js", "content.js"], "run_at": "document_end" }
+  ]
+}

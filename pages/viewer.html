@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JSON &amp; CSV Lens</title>
+  <link rel="stylesheet" href="../shared/ui.css">
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+  <div id="start" class="start"></div>
+  <div id="lens"></div>
+  <input type="file" id="file" accept=".json,.jsonl,.ndjson,.geojson,.har,.csv,.tsv,.txt,application/json,text/csv" hidden>
+  <script src="../shared/theme.js"></script>
+  <script src="../shared/charts.js"></script>
+  <script src="../lib/lens-core.js"></script>
+  <script src="../lib/lens-ui.js"></script>
+  <script src="viewer.js"></script>
+</body>
+</html>
