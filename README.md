@@ -2,6 +2,8 @@
 
 > Raw API responses, `.json`, `.jsonl` and CSV files, shown as a searchable tree, a sortable table and column statistics, right in the browser tab.
 
+© 2026 Imudaypamu · Source: [github.com/Imudaypamu/json-csv-lens](https://github.com/Imudaypamu/json-csv-lens)
+
 **JSON & CSV Lens** is a Microsoft Edge and Google Chrome extension for anyone who reads API responses, data exports and pipeline output. Open any JSON URL (an API endpoint, a presigned S3 link, a local file) and Lens renders it instead of plain text. You can also click the toolbar button to paste text or drop a file.
 
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-1757ac) ![Edge](https://img.shields.io/badge/Edge-supported-0078d7) ![Chrome](https://img.shields.io/badge/Chrome-supported-4285f4) ![Private](https://img.shields.io/badge/data-stays%20local-00b894)
@@ -85,5 +87,5 @@ Workflow: `feature/*` → `develop` → `release` → `main` (tagged `vX.Y.Z`).
 
 ## License
 
-[MIT](LICENSE) © Imudaypamu
+[MIT](LICENSE) · © 2026 Imudaypamu · Source: [github.com/Imudaypamu/json-csv-lens](https://github.com/Imudaypamu/json-csv-lens)
 <!-- common:end -->
